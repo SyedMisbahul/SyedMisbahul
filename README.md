@@ -251,12 +251,6 @@ Raw CSVs turned into analysis-ready datasets.
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SyedMisbahul&theme=github_dark" width="95%" alt="GitHub Contribution Graph"/>
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SyedMisbahul&theme=github_dark" width="47%" alt="GitHub Stats"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SyedMisbahul&theme=github_dark&utcOffset=5.5" width="47%" alt="Productive Time"/>
 
 <br/><br/>
 
@@ -294,5 +288,5 @@ Raw CSVs turned into analysis-ready datasets.
 
 </div>
  
-</div>
+
  
